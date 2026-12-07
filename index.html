@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía de Vacantes sin Experiencia en Colombia | Directorio por Oficio</title>
+<meta name="description" content="Directorio de vacantes sin experiencia en aseo, logística, producción, ventas, conductores y auxiliar de enfermería, en Bogotá, Cali, Medellín, Bucaramanga, Barranquilla y municipios cercanos. Regístrate gratis.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://comunicacionesmitrabajo-netizen.github.io/guia-vacantes-colombia/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://comunicacionesmitrabajo-netizen.github.io/guia-vacantes-colombia/">
+<meta property="og:title" content="Guía de Vacantes sin Experiencia en Colombia | Directorio por Oficio">
+<meta property="og:description" content="Directorio de vacantes sin experiencia en aseo, logística, producción, ventas, conductores y auxiliar de enfermería en las principales ciudades de Colombia y sus municipios cercanos.">
+<meta property="og:locale" content="es_CO">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1b2a4a;
+    --navy-deep:#11192c;
+    --mustard:#c98a2b;
+    --mustard-dark:#a06f20;
+    --paper:#faf7f0;
+    --surface:#ffffff;
+    --line:#dcd5c3;
+    --text:#20232b;
+    --text-soft:#5c6070;
+    --alert:#8a3324;
+    --alert-bg:#f6e9e3;
+    --font-display:"Lora", Georgia, "Times New Roman", serif;
+    --font-body:"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:var(--font-body);
+    color:var(--text);
+    background:var(--paper);
+    line-height:1.6;
+  }
+  h1,h2,h3{font-family:var(--font-display);font-weight:700;line-height:1.15;color:var(--navy);}
+  a{color:var(--navy);}
+  a:focus-visible, button:focus-visible, summary:focus-visible{outline:3px solid var(--mustard);outline-offset:2px;}
+
+  .layout{display:grid;grid-template-columns:260px 1fr;min-height:100vh;}
+
+  aside.rail{
+    background:var(--navy);
+    color:#e7e9ef;
+    padding:28px 22px;
+    position:sticky;
+    top:0;
+    align-self:start;
+    height:100vh;
+    overflow-y:auto;
+  }
+  aside.rail .brand{
+    font-family:var(--font-display);
+    font-size:1.25rem;
+    font-weight:700;
+    color:#fff;
+    margin:0 0 4px;
+  }
+  aside.rail .brand-sub{
+    font-size:.74rem;
+    color:#9aa3bb;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    margin:0 0 26px;
+  }
+  aside.rail nav ul{list-style:none;margin:0 0 24px;padding:0;}
+  aside.rail nav li{margin-bottom:2px;}
+  aside.rail nav a{
+    display:block;
+    color:#c7cce0;
+    text-decoration:none;
+    font-size:.88rem;
+    font-weight:600;
+    padding:9px 10px;
+    border-radius:6px;
+    border-left:3px solid transparent;
+  }
+  aside.rail nav a:hover{background:rgba(255,255,255,.06);color:#fff;border-left-color:var(--mustard);}
+  aside.rail .rail-divider{border-top:1px solid rgba(255,255,255,.14);margin:18px 0;}
+  aside.rail .btn-cta{
+    display:block;
+    text-align:center;
+    background:var(--mustard);
+    color:var(--navy-deep);
+    text-decoration:none;
+    font-weight:700;
+    padding:13px 14px;
+    border-radius:6px;
+    font-size:.92rem;
+  }
+  aside.rail .btn-cta:hover{background:#d99a3f;}
+  aside.rail .rail-links a{
+    display:flex;
+    align-items:center;
+    gap:7px;
+    color:#c7cce0;
+    text-decoration:none;
+    font-size:.82rem;
+    font-weight:600;
+    padding:7px 2px;
+  }
+  aside.rail .rail-links a:hover{color:#fff;}
+
+  main.content{padding:40px 48px 60px;max-width:900px;}
+  header.page-head{margin-bottom:36px;border-bottom:3px solid var(--navy);padding-bottom:22px;}
+  header.page-head .eyebrow{
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    font-size:.78rem;
+    font-weight:700;
+    color:var(--mustard-dark);
+    margin:0 0 10px;
+  }
+  header.page-head h1{font-size:clamp(1.6rem,3.4vw,2.3rem);margin:0 0 14px;}
+  header.page-head p{color:var(--text-soft);max-width:68ch;margin:0 0 14px;}
+  .city-row{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px;padding:0;list-style:none;}
+  .city-row li{
+    font-size:.74rem;font-weight:600;color:var(--navy);
+    background:var(--surface);border:1px solid var(--line);
+    padding:4px 11px;border-radius:4px;
+  }
+  .hero-aledanos{font-size:.82rem;color:var(--text-soft);margin:0;}
+
+  section.oficio{padding:34px 0;border-top:1px solid var(--line);}
+  section.oficio:first-of-type{border-top:none;}
+  section.oficio h2{font-size:1.4rem;margin:0 0 8px;display:flex;align-items:baseline;gap:10px;}
+  section.oficio h2 .num{font-size:.95rem;color:var(--mustard-dark);font-family:var(--font-body);font-weight:700;}
+  section.oficio > p.intro{color:var(--text-soft);margin:0 0 14px;font-size:.95rem;max-width:72ch;}
+  p.cobertura{color:var(--text-soft);font-size:.85rem;margin:0 0 16px;max-width:none;}
+  p.cobertura strong{color:var(--text);}
+  .tip{
+    background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--mustard);
+    border-radius:4px;padding:11px 15px;margin:0 0 18px;font-size:.87rem;color:var(--text-soft);
+  }
+  .tip strong{color:var(--text);}
+
+  table.cargos{width:100%;border-collapse:collapse;font-size:.89rem;background:var(--surface);}
+  table.cargos caption{display:none;}
+  table.cargos th{
+    text-align:left;font-family:var(--font-body);font-weight:700;color:var(--navy);
+    border-bottom:2px solid var(--navy);padding:8px 10px;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;
+  }
+  table.cargos td{border-bottom:1px solid var(--line);padding:12px 10px;vertical-align:top;color:var(--text-soft);}
+  table.cargos td.col-cargo{color:var(--text);font-weight:600;width:19%;}
+  table.cargos td.col-ciudades{width:21%;font-size:.82rem;}
+  table.cargos td.col-ciudades ul{margin:0;padding-left:16px;}
+  table.cargos td.col-aplicar{width:11%;text-align:right;}
+  table.cargos a.link-aplicar{
+    color:var(--navy);font-weight:700;text-decoration:none;font-size:.85rem;white-space:nowrap;
+  }
+  table.cargos a.link-aplicar:hover{color:var(--mustard-dark);}
+  table.cargos tr:last-child td{border-bottom:none;}
+
+  section.fraude{margin:40px 0;padding:26px 24px;background:var(--alert-bg);border-left:4px solid var(--alert);border-radius:4px;}
+  section.fraude h2{color:var(--alert);font-size:1.25rem;margin:0 0 10px;}
+  section.fraude p{color:#6e2c1f;margin:0 0 10px;font-size:.92rem;max-width:70ch;}
+  section.fraude p:last-child{margin-bottom:0;}
+
+  section.preguntas{padding:34px 0;border-top:1px solid var(--line);}
+  section.preguntas h2{font-size:1.4rem;margin:0 0 18px;}
+  ol.qa{list-style:none;counter-reset:qa;margin:0;padding:0;}
+  ol.qa li{counter-increment:qa;margin:0 0 18px;padding-left:34px;position:relative;}
+  ol.qa li::before{
+    content:counter(qa);
+    position:absolute;left:0;top:1px;
+    width:24px;height:24px;border-radius:50%;
+    background:var(--navy);color:#fff;font-size:.78rem;font-weight:700;
+    display:flex;align-items:center;justify-content:center;
+  }
+  ol.qa dt{font-weight:700;color:var(--navy);margin:0 0 4px;font-size:.96rem;}
+  ol.qa dd{margin:0;color:var(--text-soft);font-size:.9rem;max-width:68ch;}
+
+  section.canales{margin:34px 0;padding:26px 24px;background:var(--surface);border:1px solid var(--line);border-radius:6px;}
+  section.canales h2{font-size:1.2rem;margin:0 0 6px;}
+  section.canales p.intro{color:var(--text-soft);font-size:.9rem;margin:0 0 16px;}
+  .canal-list{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin:0;padding:0;}
+  .canal-list li{
+    flex:1 1 220px;border:1px solid var(--line);border-radius:6px;padding:14px 16px;
+  }
+  .canal-list h3{font-size:.95rem;margin:0 0 6px;color:var(--navy);}
+  .canal-list p{font-size:.83rem;color:var(--text-soft);margin:0 0 10px;}
+  .canal-list a{font-weight:700;font-size:.85rem;text-decoration:none;}
+  .canal-list a:hover{color:var(--mustard-dark);}
+
+  section.cta-final{
+    text-align:center;padding:40px 24px;background:var(--navy);color:#fff;border-radius:8px;margin:40px 0 20px;
+  }
+  section.cta-final h2{color:#fff;margin:0 0 10px;font-size:1.5rem;}
+  section.cta-final p{color:#c7cce0;max-width:520px;margin:0 auto 20px;}
+  section.cta-final a.btn-cta-lg{
+    display:inline-block;background:var(--mustard);color:var(--navy-deep);text-decoration:none;
+    font-weight:700;padding:13px 28px;border-radius:6px;
+  }
+  section.cta-final a.btn-cta-lg:hover{background:#d99a3f;}
+
+  footer.page-foot{border-top:1px solid var(--line);padding-top:18px;margin-top:10px;font-size:.82rem;color:var(--text-soft);}
+  footer.page-foot a{color:var(--navy);}
+  footer.page-foot .creditos{margin-top:10px;font-size:.74rem;color:#8a8e9a;}
+
+  .mobile-bar{display:none;}
+
+  @media (max-width:860px){
+    .layout{grid-template-columns:1fr;}
+    aside.rail{
+      position:sticky;top:0;height:auto;padding:14px 18px;
+      display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;z-index:20;
+    }
+    aside.rail .brand,aside.rail .brand-sub,aside.rail .rail-divider,aside.rail .btn-cta,aside.rail .rail-links{display:none;}
+    aside.rail nav ul{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:4px;margin:0;padding:0;width:100%;}
+    aside.rail nav li{margin:0;flex-shrink:0;}
+    aside.rail nav a{white-space:nowrap;padding:8px 10px;}
+    main.content{padding:24px 18px 50px;}
+    table.cargos, table.cargos thead, table.cargos tbody, table.cargos th, table.cargos td, table.cargos tr{display:block;}
+    table.cargos thead{display:none;}
+    table.cargos tr{border:1px solid var(--line);border-radius:6px;margin-bottom:12px;padding:12px;}
+    table.cargos td{border:none;padding:4px 0;}
+    table.cargos td.col-aplicar{text-align:left;margin-top:6px;}
+    table.cargos td::before{content:attr(data-label);display:block;font-size:.72rem;text-transform:uppercase;color:var(--mustard-dark);font-weight:700;margin-bottom:2px;}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Guía de Vacantes de Empleo en Colombia",
+  "url": "https://comunicacionesmitrabajo-netizen.github.io/guia-vacantes-colombia/",
+  "inLanguage": "es-CO",
+  "description": "Directorio de vacantes de logística, aseo, producción, ventas, conductores y mantenimiento en las principales ciudades de Colombia.",
+  "creator": {
+    "@type": "Person",
+    "name": "Cristian Andrés Mican Chávez",
+    "jobTitle": "Consultor de empresas y experto en marketing"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Cristian Andrés Mican Chávez",
+  "jobTitle": "Consultor de empresas y experto en marketing",
+  "description": "Consultor de empresas y experto en marketing, creador de esta guía informativa de vacantes de empleo en Colombia."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"¿Cómo conseguir trabajo sin experiencia en Bogotá, Cali o Medellín?","acceptedAnswer":{"@type":"Answer","text":"Las vacantes de servicios generales, auxiliar de bodega, ayudante de producción e impulsador(a) suelen no pedir experiencia previa y ofrecen capacitación inicial. Regístrate con tus datos y la plataforma te muestra las vacantes de entrada disponibles en tu ciudad."}},
+    {"@type":"Question","name":"¿Qué vacantes hay para bachilleres sin experiencia?","acceptedAnswer":{"@type":"Answer","text":"Auxiliar de bodega, auxiliar logístico, ayudante de producción, aseo y oficios varios, supernumerario e impulsador(a) son los cargos más comunes para bachilleres que buscan su primer empleo formal."}},
+    {"@type":"Question","name":"¿Qué se necesita para trabajar en aseo industrial o servicios generales?","acceptedAnswer":{"@type":"Answer","text":"Para aseo y oficios varios generalmente basta con disponibilidad de turno y documentos al día. Para aseo con alturas se pide certificado de alturas vigente, y para aseo con manipulación de alimentos se requiere el certificado médico de aptitud y la capacitación en Buenas Prácticas de Manufactura (BPM)."}},
+    {"@type":"Question","name":"¿Dónde encontrar trabajo de conductor con licencia C1 o C2?","acceptedAnswer":{"@type":"Answer","text":"Hay vacantes activas de conductor C1, C2 y C3 para reparto, mensajería y operación de montacargas en Bogotá, Cali, Medellín, Bucaramanga, Barranquilla y la costa. Regístrate indicando tu categoría de licencia para recibir las vacantes que coinciden."}},
+    {"@type":"Question","name":"¿Cuánto gana un auxiliar de enfermería en Colombia?","acceptedAnswer":{"@type":"Answer","text":"El salario varía según la ciudad, el turno y si el contrato es de lunes a viernes o por turnos rotativos. Regístrate indicando tu ciudad y tu experiencia para ver el salario exacto de las vacantes activas de auxiliar de enfermería."}},
+    {"@type":"Question","name":"¿Hasta qué edad puedo aplicar a estas vacantes?","acceptedAnswer":{"@type":"Answer","text":"Muchas vacantes de aseo, logística, producción, ventas, conductores y mantenimiento aceptan candidatos mayores de 40 años, e incluso cerca de los 50 en varios cargos. El límite real suele ser más alto de lo que muchos candidatos creen."}},
+    {"@type":"Question","name":"¿Cómo saber si una oferta de trabajo es falsa?","acceptedAnswer":{"@type":"Answer","text":"Desconfía si te piden pagar por exámenes médicos, cursos, kits de dotación o 'asegurar el cupo', si el salario ofrecido está muy por encima del promedio del mercado, o si te piden tu clave o un código de verificación por WhatsApp. Verifica siempre el nombre exacto de la empresa antes de una entrevista presencial."}},
+    {"@type":"Question","name":"¿Hay vacantes en Soacha, Bello, Itagüí u otros municipios cercanos a las ciudades principales?","acceptedAnswer":{"@type":"Answer","text":"Sí. Además de Bogotá, Cali, Medellín, Bucaramanga y Barranquilla, hay vacantes activas en municipios cercanos como Soacha, Chía, Cota y Zipaquirá (sabana de Bogotá), Yumbo, Jamundí y Palmira (área de Cali), Bello, Itagüí y Envigado (Valle de Aburrá, Medellín), Floridablanca y Girón (área de Bucaramanga), y Soledad y Malambo (área de Barranquilla)."}}
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="layout">
+
+<aside class="rail">
+  <p class="brand">Guía de Vacantes</p>
+  <p class="brand-sub">Colombia · Directorio por oficio</p>
+  <nav aria-label="Categorías de empleo">
+    <ul>
+      <li><a href="#servicios-generales">Aseo</a></li>
+      <li><a href="#logistica-bodega">Logística</a></li>
+      <li><a href="#conductores">Conductores</a></li>
+      <li><a href="#ventas">Ventas</a></li>
+      <li><a href="#produccion">Producción</a></li>
+      <li><a href="#salud">Salud</a></li>
+      <li><a href="#mantenimiento">Mantenimiento</a></li>
+      <li><a href="#fraude">Evita fraudes</a></li>
+      <li><a href="#preguntas">Preguntas</a></li>
+    </ul>
+  </nav>
+  <div class="rail-divider"></div>
+  <div class="rail-links">
+    <a href="https://whatsapp.com/channel/0029Vb8suEF9hXEzhX9OfR0X" target="_blank" rel="noopener">Canal de WhatsApp →</a>
+    <a href="https://www.tiktok.com/@mitrabajo.co" target="_blank" rel="noopener">TikTok @mitrabajo.co →</a>
+  </div>
+  <div class="rail-divider"></div>
+  <a class="btn-cta" href="https://mitrabajo.co/landing?utm_campaign=39146">Regístrate gratis</a>
+</aside>
+
+<main class="content">
+
+  <header class="page-head">
+    <p class="eyebrow">Directorio de vacantes activas</p>
+    <h1>Vacantes de empleo sin experiencia en Bogotá, Cali, Medellín y más ciudades de Colombia</h1>
+    <p>Trabajo de aseo y servicios generales, auxiliar de bodega, conductor con licencia, asesor comercial, operario de producción, auxiliar de enfermería o técnico de mantenimiento, con turnos de tiempo completo, medio tiempo, fines de semana o de lunes a viernes.</p>
+    <ul class="city-row">
+      <li>Bogotá</li><li>Cali</li><li>Medellín</li><li>Bucaramanga</li><li>Barranquilla</li>
+    </ul>
+    <p class="hero-aledanos">También en municipios cercanos: Soacha, Chía, Bello, Itagüí, Envigado, Floridablanca, Yumbo, Jamundí y Soledad, entre otros.</p>
+  </header>
+
+  <section class="oficio" id="servicios-generales">
+    <h2><span class="num">01</span> Trabajo de aseo y servicios generales</h2>
+    <p class="intro">Vacantes de servicios generales publicadas hoy, para quienes buscan cómo conseguir empleo de aseo sin experiencia previa, con turnos rotativos de mañana, tarde, noche o de lunes a viernes.</p>
+    <p class="tip"><strong>Dato útil:</strong> si una vacante pide "carné de manipulación de alimentos", el trámite correcto es el certificado médico de aptitud más la capacitación en Buenas Prácticas de Manufactura (BPM). Nunca debe cobrarse como un curso costoso aparte.</p>
+    <p class="cobertura"><strong>Cobertura:</strong> también en municipios cercanos — sabana de Bogotá (Soacha, Chía, Cota, Cajicá, Zipaquirá, Funza, Mosquera, Madrid, Tocancipá), área de Cali (Yumbo, Jamundí, Candelaria, Palmira), Valle de Aburrá (Bello, Itagüí, Envigado, Sabaneta, La Estrella, Rionegro, Caldas, Barbosa), área de Bucaramanga (Floridablanca, Girón, Piedecuesta) y área de Barranquilla (Soledad, Malambo, Puerto Colombia, Galapa).</p>
+    <table class="cargos">
+      <thead><tr><th>Cargo</th><th>Descripción</th><th>Ciudades</th><th></th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Aseo y oficios varios</td>
+          <td data-label="Descripción">Limpieza, orden y mantenimiento básico en oficinas, conjuntos residenciales y centros comerciales. Lunes a viernes o turnos rotativos; sin experiencia obligatoria, con capacitación inicial.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Aseo industrial con BPM</td>
+          <td data-label="Descripción">Para plantas de alimentos y bebidas, siguiendo protocolos de inocuidad e higiene industrial. Turnos rotativos e instructivos de limpieza por área.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Aseo con trabajo en alturas</td>
+          <td data-label="Descripción">Limpieza de fachadas, bodegas y estructuras elevadas. Requiere certificado de alturas vigente; de las mejor pagas por el riesgo de la labor.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Aseo hospitalario</td>
+          <td data-label="Descripción">Limpieza clínica en clínicas y hospitales siguiendo protocolos de bioseguridad. Turnos rotativos de 6 y 8 horas, capacitación inicial incluida.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Aseo con manipulación de alimentos</td>
+          <td data-label="Descripción">Para plantas, restaurantes y centros de producción. Requiere certificado médico de aptitud y capacitación en BPM; muchas empresas facilitan el trámite.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="oficio" id="logistica-bodega">
+    <h2><span class="num">02</span> Trabajo de logística y bodega</h2>
+    <p class="intro">Cómo conseguir empleo en logística sin experiencia: las vacantes de entrada más comunes en centros de distribución y bodegas de Colombia.</p>
+    <p class="tip"><strong>Dato útil:</strong> si ya trabajaste antes en bodega o logística, menciónalo en tu hoja de vida; suele jugar a tu favor frente a otros candidatos.</p>
+    <p class="cobertura"><strong>Cobertura:</strong> también en municipios cercanos — sabana de Bogotá (Soacha, Chía, Cota, Cajicá, Zipaquirá, Funza, Mosquera, Madrid, Tocancipá), área de Cali (Yumbo, Jamundí, Candelaria, Palmira), Valle de Aburrá (Bello, Itagüí, Envigado, Sabaneta, La Estrella, Rionegro, Caldas, Barbosa), área de Bucaramanga (Floridablanca, Girón, Piedecuesta) y área de Barranquilla (Soledad, Malambo, Puerto Colombia, Galapa).</p>
+    <table class="cargos">
+      <thead><tr><th>Cargo</th><th>Descripción</th><th>Ciudades</th><th></th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Auxiliar de bodega / cargue y descargue</td>
+          <td data-label="Descripción">Alistamiento, cargue, descargue, recepción y despacho de mercancía en turnos rotativos de 8 horas. La vacante más buscada por bachilleres sin experiencia.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Auxiliar de almacén</td>
+          <td data-label="Descripción">Inventario, organización de estantería y control de existencias. Posibilidad de crecer a supervisión de bodega con el tiempo.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Auxiliar de despacho</td>
+          <td data-label="Descripción">Alistar pedidos, verificar guías de remisión y cargar vehículos de reparto. Turnos rotativos y pago quincenal.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Auxiliar / operario logístico</td>
+          <td data-label="Descripción">Procesos de picking, packing, recepción y control de inventarios, con capacitación en sitio para quienes no tienen experiencia certificada.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Operador de montacargas</td>
+          <td data-label="Descripción">Licencia de conducción C1 o C2, para mover mercancía dentro de bodegas y centros de distribución. Mejor remuneración por requerir certificación.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="oficio" id="conductores">
+    <h2><span class="num">03</span> Trabajo de conductor y mensajero</h2>
+    <p class="intro">Vacantes para quienes tienen licencia de conducción y buscan trabajo de reparto, mensajería o transporte de carga liviana.</p>
+    <p class="tip"><strong>Dato útil:</strong> verifica el estado de tu licencia en el RUNT antes de aplicar; una licencia vencida o con comparendos puede demorar tu proceso.</p>
+    <p class="cobertura"><strong>Cobertura:</strong> además de las ciudades principales y la costa, hay vacantes en Soacha y Chía (Bogotá), Yumbo y Jamundí (Cali), Bello e Itagüí (Medellín), Floridablanca y Girón (Bucaramanga) y Soledad y Malambo (Barranquilla).</p>
+    <table class="cargos">
+      <thead><tr><th>Cargo</th><th>Descripción</th><th>Ciudades</th><th></th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Conductor C1, C2 o C3</td>
+          <td data-label="Descripción">Reparto urbano y transporte de mercancía, turnos diurnos, pago por kilómetro o fijo. También rutas interdepartamentales para quienes viajan.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Medellín</li><li>Bucaramanga</li><li>Barranquilla</li><li>Costa (Valledupar, Montería)</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Mensajero con moto</td>
+          <td data-label="Descripción">Entregas urbanas y domicilios. Requiere licencia A2 vigente y disponibilidad de tiempo completo o medio tiempo.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Medellín</li><li>Bucaramanga</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Mensajero con licencia</td>
+          <td data-label="Descripción">Trámites bancarios, entrega de documentos y mandados dentro de la ciudad. Rutas fijas y horario de oficina en la mayoría de los casos.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Medellín</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Conductor de reparto</td>
+          <td data-label="Descripción">Distribución de productos a comercios y hogares, ruta asignada y turnos rotativos. Ideal para estabilidad con una sola empresa.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Cali</li><li>Otras ciudades principales</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="oficio" id="ventas">
+    <h2><span class="num">04</span> Trabajo de ventas y atención al cliente</h2>
+    <p class="intro">Cómo empezar a trabajar en ventas sin experiencia: vacantes comerciales con salario base más comisión en punto de venta y en calle.</p>
+    <p class="tip"><strong>Dato útil:</strong> antes de aceptar, pide por escrito el básico fijo, el tope de comisión, la meta exigida y la fecha de pago.</p>
+    <p class="cobertura"><strong>Cobertura:</strong> también en municipios cercanos — sabana de Bogotá, área de Cali, Valle de Aburrá en Medellín, área de Bucaramanga y área de Barranquilla (ver detalle en la sección de Aseo).</p>
+    <table class="cargos">
+      <thead><tr><th>Cargo</th><th>Descripción</th><th>Ciudades</th><th></th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Asesor comercial</td>
+          <td data-label="Descripción">Ventas en punto fijo o en calle, salario base más comisión por cumplimiento. Capacitación comercial incluida.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Medellín</li><li>Bucaramanga</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Asesor integral de ventas</td>
+          <td data-label="Descripción">Atención al cliente, cierre de negocios y manejo de caja en tiendas y puntos de venta. Capacitación en producto desde el primer día.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Medellín</li><li>Bucaramanga</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Impulsador(a)</td>
+          <td data-label="Descripción">Promoción de productos en supermercados y centros comerciales, turnos de medio tiempo o completo. Frecuente para estudiantes.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Medellín</li><li>Bucaramanga</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Promotor(a) de marca</td>
+          <td data-label="Descripción">Activaciones, exhibición de producto y atención a clientes en punto de venta, con rotación entre puntos comerciales.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Medellín</li><li>Bucaramanga</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Mercaderista</td>
+          <td data-label="Descripción">Surtido, exhibición y rotación de producto en góndola, con rutas asignadas por zona o cadena de supermercados.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Medellín</li><li>Bucaramanga</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Supernumerario</td>
+          <td data-label="Descripción">Cubrir turnos y reemplazos en puntos de venta y bodegas, disponibilidad flexible. Ideal para medio tiempo o fin de semana.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Medellín</li><li>Bucaramanga</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="oficio" id="produccion">
+    <h2><span class="num">05</span> Trabajo en producción y planta</h2>
+    <p class="intro">Cómo conseguir trabajo en una planta de producción sin experiencia: vacantes de entrada con capacitación inicial incluida.</p>
+    <p class="tip"><strong>Dato útil:</strong> el examen médico de ingreso lo paga la empresa y evalúa tu aptitud para el cargo, no tu edad.</p>
+    <p class="cobertura"><strong>Cobertura:</strong> también en municipios cercanos — sabana de Bogotá, área de Cali, Valle de Aburrá en Medellín, área de Bucaramanga y área de Barranquilla (ver detalle en la sección de Aseo).</p>
+    <table class="cargos">
+      <thead><tr><th>Cargo</th><th>Descripción</th><th>Ciudades</th><th></th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Operario de producción</td>
+          <td data-label="Descripción">Plantas industriales y de manufactura, turnos rotativos y pago quincenal. Línea de producción, empaque y control de calidad básico.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Operario de planta</td>
+          <td data-label="Descripción">Manejo de máquinas, empaque y apoyo en procesos de producción industrial, con capacitación inicial.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Ayudante de producción</td>
+          <td data-label="Descripción">Apoyo en líneas de ensamble, empaque y traslado de materiales. Ideal para bachilleres sin experiencia previa en manufactura.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Operario con manipulación de alimentos</td>
+          <td data-label="Descripción">Plantas de alimentos y bebidas, protocolos de inocuidad, certificado médico de aptitud y BPM vigente.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li><li>Barranquilla</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="oficio" id="salud">
+    <h2><span class="num">06</span> Trabajo en el área de la salud</h2>
+    <p class="intro">Una de las vacantes más buscadas en el país: trabajo de auxiliar de enfermería para técnicos y tecnólogos que quieren trabajar en clínicas, hospitales o atención domiciliaria, con o sin experiencia.</p>
+    <p class="cobertura"><strong>Cobertura:</strong> también en municipios cercanos — sabana de Bogotá (Soacha, Chía, Cota, Zipaquirá), área de Cali (Yumbo, Jamundí, Palmira) y Valle de Aburrá en Medellín (Bello, Itagüí, Envigado).</p>
+    <table class="cargos">
+      <thead><tr><th>Cargo</th><th>Descripción</th><th>Ciudades</th><th></th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Auxiliar de enfermería</td>
+          <td data-label="Descripción">Clínicas, hospitales y atención domiciliaria, turnos rotativos de 6, 8 y 12 horas o lunes a viernes. Formación técnica o tecnológica con tarjeta profesional vigente; también hay vacantes para recién egresados.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Medellín</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="oficio" id="mantenimiento">
+    <h2><span class="num">07</span> Mantenimiento, soldadura y electromecánica</h2>
+    <p class="intro">Vacantes de empleo, no servicio técnico a domicilio, para técnicos con experiencia certificada o formación técnica en mantenimiento, soldadura y electromecánica.</p>
+    <p class="tip"><strong>Dato útil:</strong> para trabajo en alturas se exige el curso de alturas vigente (Res. 4272 de 2021); el examen médico ocupacional lo paga la empresa.</p>
+    <p class="cobertura"><strong>Cobertura:</strong> también en municipios cercanos — sabana de Bogotá (Soacha, Chía, Cota, Cajicá, Zipaquirá), área de Cali (Yumbo, Jamundí, Palmira), Valle de Aburrá en Medellín (Bello, Itagüí, Envigado, Sabaneta, Rionegro, Caldas) y área de Bucaramanga (Floridablanca, Girón).</p>
+    <table class="cargos">
+      <thead><tr><th>Cargo</th><th>Descripción</th><th>Ciudades</th><th></th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Técnico de mantenimiento</td>
+          <td data-label="Descripción">Mantenimiento locativo e industrial, preventivo y correctivo en edificios y plantas. Experiencia certificada o formación técnica.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Soldador</td>
+          <td data-label="Descripción">Proceso SMAW, MIG o TIG, estructuras metálicas y mantenimiento industrial. Pago por producción o fijo según empresa.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Técnico electromecánico</td>
+          <td data-label="Descripción">Mantenimiento de maquinaria industrial, motores y sistemas eléctricos. Formación en electromecánica y turnos industriales.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Metalmecánica</td>
+          <td data-label="Descripción">Operarios y técnicos con experiencia en corte, doblado y ensamble de piezas metálicas. Talleres y plantas industriales.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+        <tr>
+          <td class="col-cargo" data-label="Cargo">Mantenimiento de obra y locativos</td>
+          <td data-label="Descripción">Reparaciones generales, plomería, pintura y mantenimiento de infraestructura en edificios y conjuntos. Herramientas suministradas por la empresa.</td>
+          <td class="col-ciudades" data-label="Ciudades"><ul><li>Bogotá</li><li>Cali</li><li>Bucaramanga</li><li>Medellín</li></ul></td>
+          <td class="col-aplicar" data-label=""><a class="link-aplicar" href="https://mitrabajo.co/landing?utm_campaign=39146">Aplicar →</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="fraude" id="fraude">
+    <h2>Cómo identificar una oferta de trabajo falsa</h2>
+    <p><strong>Nunca debes pagar por una vacante.</strong> Ninguna empresa seria cobra por exámenes médicos de ingreso, cursos, kits de dotación o por "asegurar el cupo". El examen médico ocupacional lo paga el empleador, no el candidato, y evalúa si estás apto para el cargo, no tu edad. Desconfía de salarios muy por encima del promedio del mercado y de reclutadores que piden tu clave o un código de verificación por WhatsApp.</p>
+    <p><strong>Verifica antes de ir a una entrevista presencial.</strong> Confirma el nombre exacto de la empresa que contrata. Si tienes licencia de conducción, consulta su estado en el RUNT, y recuerda que el período de prueba es un contrato laboral pagado desde el primer día, de máximo dos meses.</p>
+  </section>
+
+  <section class="preguntas" id="preguntas">
+    <h2>Preguntas frecuentes sobre cómo conseguir empleo</h2>
+    <ol class="qa">
+      <li><dl><dt>¿Cómo conseguir trabajo sin experiencia en Bogotá, Cali o Medellín?</dt><dd>Las vacantes de servicios generales, auxiliar de bodega, ayudante de producción e impulsador(a) suelen no pedir experiencia previa y ofrecen capacitación inicial. Regístrate con tus datos y recibe las vacantes de entrada disponibles en tu ciudad.</dd></dl></li>
+      <li><dl><dt>¿Qué vacantes hay para bachilleres sin experiencia?</dt><dd>Auxiliar de bodega, auxiliar logístico, ayudante de producción, aseo y oficios varios, supernumerario e impulsador(a) son los cargos más comunes para bachilleres que buscan su primer empleo formal.</dd></dl></li>
+      <li><dl><dt>¿Qué se necesita para trabajar en aseo industrial o servicios generales?</dt><dd>Para aseo y oficios varios generalmente basta con disponibilidad de turno y documentos al día. Para aseo con alturas se pide certificado de alturas vigente, y para manipulación de alimentos el certificado médico de aptitud y la capacitación en BPM.</dd></dl></li>
+      <li><dl><dt>¿Dónde encontrar trabajo de conductor con licencia C1 o C2?</dt><dd>Hay vacantes activas de conductor C1, C2 y C3 para reparto, mensajería y operación de montacargas en Bogotá, Cali, Medellín, Bucaramanga, Barranquilla y la costa.</dd></dl></li>
+      <li><dl><dt>¿Cuánto gana un auxiliar de enfermería en Colombia?</dt><dd>El salario varía según la ciudad, el turno y si el contrato es de lunes a viernes o por turnos rotativos. Regístrate indicando tu ciudad y experiencia para ver el salario exacto de las vacantes activas.</dd></dl></li>
+      <li><dl><dt>¿Hasta qué edad puedo aplicar a estas vacantes?</dt><dd>Muchas vacantes de aseo, logística, producción, ventas, conductores y mantenimiento aceptan candidatos mayores de 40 años, e incluso cerca de los 50 en varios cargos.</dd></dl></li>
+      <li><dl><dt>¿Cómo saber si una oferta de trabajo es falsa?</dt><dd>Desconfía si te piden pagar por exámenes médicos, cursos, kits de dotación o "asegurar el cupo", si el salario está muy por encima del promedio, o si piden tu clave o un código por WhatsApp.</dd></dl></li>
+      <li><dl><dt>¿Hay vacantes en Soacha, Bello, Itagüí u otros municipios cercanos?</dt><dd>Sí. Además de las 5 ciudades principales, hay vacantes activas en municipios como Soacha, Chía, Cota, Yumbo, Jamundí, Palmira, Bello, Itagüí, Envigado, Floridablanca, Girón, Soledad y Malambo.</dd></dl></li>
+    </ol>
+  </section>
+
+  <section class="canales" id="canales">
+    <h2>Más formas de enterarte de nuevas vacantes</h2>
+    <p class="intro">Además del registro en la plataforma, únete a estos canales gratuitos para recibir vacantes y procesos de selección en vivo.</p>
+    <ul class="canal-list">
+      <li>
+        <h3>Canal de WhatsApp</h3>
+        <p>Recibe vacantes nuevas directo en WhatsApp, sin guardar ningún número.</p>
+        <a href="https://whatsapp.com/channel/0029Vb8suEF9hXEzhX9OfR0X" target="_blank" rel="noopener">Unirme al canal →</a>
+      </li>
+      <li>
+        <h3>TikTok @mitrabajo.co</h3>
+        <p>Lives de empleo con vacantes, requisitos y procesos de selección en tiempo real.</p>
+        <a href="https://www.tiktok.com/@mitrabajo.co" target="_blank" rel="noopener">Ver en TikTok →</a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="cta-final">
+    <h2>Regístrate gratis y recibe vacantes según tu perfil</h2>
+    <p>Logística, aseo, producción, ventas, conductores, salud y mantenimiento en Bogotá, Cali, Medellín, Bucaramanga, Barranquilla y municipios cercanos.</p>
+    <a class="btn-cta-lg" href="https://mitrabajo.co/landing?utm_campaign=39146">Registrarme ahora</a>
+  </section>
+
+  <footer class="page-foot">
+    <p>Contenido informativo sobre vacantes de empleo en Colombia. <a href="https://mitrabajo.co/landing?utm_campaign=39146">Regístrate aquí</a> para ver las vacantes activas según tu perfil. El registro es gratuito y no tiene ningún costo.</p>
+    <p class="creditos">Página creada por Cristian Andrés Mican Chávez, consultor de empresas y experto en marketing.</p>
+  </footer>
+
+</main>
+</div>
+</body>
+</html>
