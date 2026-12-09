@@ -15,216 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --navy:#1b2a4a;
-    --navy-deep:#11192c;
-    --mustard:#c98a2b;
-    --mustard-dark:#a06f20;
-    --paper:#faf7f0;
-    --surface:#ffffff;
-    --line:#dcd5c3;
-    --text:#20232b;
-    --text-soft:#5c6070;
-    --alert:#8a3324;
-    --alert-bg:#f6e9e3;
-    --font-display:"Lora", Georgia, "Times New Roman", serif;
-    --font-body:"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-  }
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{
-    margin:0;
-    font-family:var(--font-body);
-    color:var(--text);
-    background:var(--paper);
-    line-height:1.6;
-  }
-  h1,h2,h3{font-family:var(--font-display);font-weight:700;line-height:1.15;color:var(--navy);}
-  a{color:var(--navy);}
-  a:focus-visible, button:focus-visible, summary:focus-visible{outline:3px solid var(--mustard);outline-offset:2px;}
-
-  .layout{display:grid;grid-template-columns:260px 1fr;min-height:100vh;}
-
-  aside.rail{
-    background:var(--navy);
-    color:#e7e9ef;
-    padding:28px 22px;
-    position:sticky;
-    top:0;
-    align-self:start;
-    height:100vh;
-    overflow-y:auto;
-  }
-  aside.rail .brand{
-    font-family:var(--font-display);
-    font-size:1.25rem;
-    font-weight:700;
-    color:#fff;
-    margin:0 0 4px;
-  }
-  aside.rail .brand-sub{
-    font-size:.74rem;
-    color:#9aa3bb;
-    text-transform:uppercase;
-    letter-spacing:.08em;
-    margin:0 0 26px;
-  }
-  aside.rail nav ul{list-style:none;margin:0 0 24px;padding:0;}
-  aside.rail nav li{margin-bottom:2px;}
-  aside.rail nav a{
-    display:block;
-    color:#c7cce0;
-    text-decoration:none;
-    font-size:.88rem;
-    font-weight:600;
-    padding:9px 10px;
-    border-radius:6px;
-    border-left:3px solid transparent;
-  }
-  aside.rail nav a:hover{background:rgba(255,255,255,.06);color:#fff;border-left-color:var(--mustard);}
-  aside.rail .rail-divider{border-top:1px solid rgba(255,255,255,.14);margin:18px 0;}
-  aside.rail .btn-cta{
-    display:block;
-    text-align:center;
-    background:var(--mustard);
-    color:var(--navy-deep);
-    text-decoration:none;
-    font-weight:700;
-    padding:13px 14px;
-    border-radius:6px;
-    font-size:.92rem;
-  }
-  aside.rail .btn-cta:hover{background:#d99a3f;}
-  aside.rail .rail-links a{
-    display:flex;
-    align-items:center;
-    gap:7px;
-    color:#c7cce0;
-    text-decoration:none;
-    font-size:.82rem;
-    font-weight:600;
-    padding:7px 2px;
-  }
-  aside.rail .rail-links a:hover{color:#fff;}
-
-  main.content{padding:40px 48px 60px;max-width:900px;}
-  header.page-head{margin-bottom:36px;border-bottom:3px solid var(--navy);padding-bottom:22px;}
-  header.page-head .eyebrow{
-    text-transform:uppercase;
-    letter-spacing:.1em;
-    font-size:.78rem;
-    font-weight:700;
-    color:var(--mustard-dark);
-    margin:0 0 10px;
-  }
-  header.page-head h1{font-size:clamp(1.6rem,3.4vw,2.3rem);margin:0 0 14px;}
-  header.page-head p{color:var(--text-soft);max-width:68ch;margin:0 0 14px;}
-  .city-row{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px;padding:0;list-style:none;}
-  .city-row li{
-    font-size:.74rem;font-weight:600;color:var(--navy);
-    background:var(--surface);border:1px solid var(--line);
-    padding:4px 11px;border-radius:4px;
-  }
-  .hero-aledanos{font-size:.82rem;color:var(--text-soft);margin:0;}
-
-  section.oficio{padding:34px 0;border-top:1px solid var(--line);}
-  section.oficio:first-of-type{border-top:none;}
-  section.oficio h2{font-size:1.4rem;margin:0 0 8px;display:flex;align-items:baseline;gap:10px;}
-  section.oficio h2 .num{font-size:.95rem;color:var(--mustard-dark);font-family:var(--font-body);font-weight:700;}
-  section.oficio > p.intro{color:var(--text-soft);margin:0 0 14px;font-size:.95rem;max-width:72ch;}
-  p.cobertura{color:var(--text-soft);font-size:.85rem;margin:0 0 16px;max-width:none;}
-  p.cobertura strong{color:var(--text);}
-  .tip{
-    background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--mustard);
-    border-radius:4px;padding:11px 15px;margin:0 0 18px;font-size:.87rem;color:var(--text-soft);
-  }
-  .tip strong{color:var(--text);}
-
-  table.cargos{width:100%;border-collapse:collapse;font-size:.89rem;background:var(--surface);}
-  table.cargos caption{display:none;}
-  table.cargos th{
-    text-align:left;font-family:var(--font-body);font-weight:700;color:var(--navy);
-    border-bottom:2px solid var(--navy);padding:8px 10px;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;
-  }
-  table.cargos td{border-bottom:1px solid var(--line);padding:12px 10px;vertical-align:top;color:var(--text-soft);}
-  table.cargos td.col-cargo{color:var(--text);font-weight:600;width:19%;}
-  table.cargos td.col-ciudades{width:21%;font-size:.82rem;}
-  table.cargos td.col-ciudades ul{margin:0;padding-left:16px;}
-  table.cargos td.col-aplicar{width:11%;text-align:right;}
-  table.cargos a.link-aplicar{
-    color:var(--navy);font-weight:700;text-decoration:none;font-size:.85rem;white-space:nowrap;
-  }
-  table.cargos a.link-aplicar:hover{color:var(--mustard-dark);}
-  table.cargos tr:last-child td{border-bottom:none;}
-
-  section.fraude{margin:40px 0;padding:26px 24px;background:var(--alert-bg);border-left:4px solid var(--alert);border-radius:4px;}
-  section.fraude h2{color:var(--alert);font-size:1.25rem;margin:0 0 10px;}
-  section.fraude p{color:#6e2c1f;margin:0 0 10px;font-size:.92rem;max-width:70ch;}
-  section.fraude p:last-child{margin-bottom:0;}
-
-  section.preguntas{padding:34px 0;border-top:1px solid var(--line);}
-  section.preguntas h2{font-size:1.4rem;margin:0 0 18px;}
-  ol.qa{list-style:none;counter-reset:qa;margin:0;padding:0;}
-  ol.qa li{counter-increment:qa;margin:0 0 18px;padding-left:34px;position:relative;}
-  ol.qa li::before{
-    content:counter(qa);
-    position:absolute;left:0;top:1px;
-    width:24px;height:24px;border-radius:50%;
-    background:var(--navy);color:#fff;font-size:.78rem;font-weight:700;
-    display:flex;align-items:center;justify-content:center;
-  }
-  ol.qa dt{font-weight:700;color:var(--navy);margin:0 0 4px;font-size:.96rem;}
-  ol.qa dd{margin:0;color:var(--text-soft);font-size:.9rem;max-width:68ch;}
-
-  section.canales{margin:34px 0;padding:26px 24px;background:var(--surface);border:1px solid var(--line);border-radius:6px;}
-  section.canales h2{font-size:1.2rem;margin:0 0 6px;}
-  section.canales p.intro{color:var(--text-soft);font-size:.9rem;margin:0 0 16px;}
-  .canal-list{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin:0;padding:0;}
-  .canal-list li{
-    flex:1 1 220px;border:1px solid var(--line);border-radius:6px;padding:14px 16px;
-  }
-  .canal-list h3{font-size:.95rem;margin:0 0 6px;color:var(--navy);}
-  .canal-list p{font-size:.83rem;color:var(--text-soft);margin:0 0 10px;}
-  .canal-list a{font-weight:700;font-size:.85rem;text-decoration:none;}
-  .canal-list a:hover{color:var(--mustard-dark);}
-
-  section.cta-final{
-    text-align:center;padding:40px 24px;background:var(--navy);color:#fff;border-radius:8px;margin:40px 0 20px;
-  }
-  section.cta-final h2{color:#fff;margin:0 0 10px;font-size:1.5rem;}
-  section.cta-final p{color:#c7cce0;max-width:520px;margin:0 auto 20px;}
-  section.cta-final a.btn-cta-lg{
-    display:inline-block;background:var(--mustard);color:var(--navy-deep);text-decoration:none;
-    font-weight:700;padding:13px 28px;border-radius:6px;
-  }
-  section.cta-final a.btn-cta-lg:hover{background:#d99a3f;}
-
-  footer.page-foot{border-top:1px solid var(--line);padding-top:18px;margin-top:10px;font-size:.82rem;color:var(--text-soft);}
-  footer.page-foot a{color:var(--navy);}
-  footer.page-foot .creditos{margin-top:10px;font-size:.74rem;color:#8a8e9a;}
-
-  .mobile-bar{display:none;}
-
-  @media (max-width:860px){
-    .layout{grid-template-columns:1fr;}
-    aside.rail{
-      position:sticky;top:0;height:auto;padding:14px 18px;
-      display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;z-index:20;
-    }
-    aside.rail .brand,aside.rail .brand-sub,aside.rail .rail-divider,aside.rail .btn-cta,aside.rail .rail-links{display:none;}
-    aside.rail nav ul{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:4px;margin:0;padding:0;width:100%;}
-    aside.rail nav li{margin:0;flex-shrink:0;}
-    aside.rail nav a{white-space:nowrap;padding:8px 10px;}
-    main.content{padding:24px 18px 50px;}
-    table.cargos, table.cargos thead, table.cargos tbody, table.cargos th, table.cargos td, table.cargos tr{display:block;}
-    table.cargos thead{display:none;}
-    table.cargos tr{border:1px solid var(--line);border-radius:6px;margin-bottom:12px;padding:12px;}
-    table.cargos td{border:none;padding:4px 0;}
-    table.cargos td.col-aplicar{text-align:left;margin-top:6px;}
-    table.cargos td::before{content:attr(data-label);display:block;font-size:.72rem;text-transform:uppercase;color:var(--mustard-dark);font-weight:700;margin-bottom:2px;}
-  }
-</style>
+<link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -284,6 +75,8 @@
       <li><a href="#mantenimiento">Mantenimiento</a></li>
       <li><a href="#fraude">Evita fraudes</a></li>
       <li><a href="#preguntas">Preguntas</a></li>
+      <li><a href="#ciudades">Por ciudad</a></li>
+      <li><a href="#guias">Guías</a></li>
     </ul>
   </nav>
   <div class="rail-divider"></div>
@@ -353,6 +146,7 @@
     <h2><span class="num">02</span> Trabajo de logística y bodega</h2>
     <p class="intro">Cómo conseguir empleo en logística sin experiencia: las vacantes de entrada más comunes en centros de distribución y bodegas de Colombia.</p>
     <p class="tip"><strong>Dato útil:</strong> si ya trabajaste antes en bodega o logística, menciónalo en tu hoja de vida; suele jugar a tu favor frente a otros candidatos.</p>
+    <p class="ver-guia"><a href="funciones-auxiliar-bodega.html">Ver guía completa: funciones y salario de un auxiliar de bodega →</a></p>
     <p class="cobertura"><strong>Cobertura:</strong> también en municipios cercanos — sabana de Bogotá (Soacha, Chía, Cota, Cajicá, Zipaquirá, Funza, Mosquera, Madrid, Tocancipá), área de Cali (Yumbo, Jamundí, Candelaria, Palmira), Valle de Aburrá (Bello, Itagüí, Envigado, Sabaneta, La Estrella, Rionegro, Caldas, Barbosa), área de Bucaramanga (Floridablanca, Girón, Piedecuesta) y área de Barranquilla (Soledad, Malambo, Puerto Colombia, Galapa).</p>
     <table class="cargos">
       <thead><tr><th>Cargo</th><th>Descripción</th><th>Ciudades</th><th></th></tr></thead>
@@ -473,12 +267,14 @@
         </tr>
       </tbody>
     </table>
+    <p class="ver-guia"><a href="que-es-supernumerario.html">Ver guía completa: qué es un supernumerario y cómo conseguir ese trabajo →</a></p>
   </section>
 
   <section class="oficio" id="produccion">
     <h2><span class="num">05</span> Trabajo en producción y planta</h2>
     <p class="intro">Cómo conseguir trabajo en una planta de producción sin experiencia: vacantes de entrada con capacitación inicial incluida.</p>
     <p class="tip"><strong>Dato útil:</strong> el examen médico de ingreso lo paga la empresa y evalúa tu aptitud para el cargo, no tu edad.</p>
+    <p class="ver-guia"><a href="funciones-operario-produccion.html">Ver guía completa: qué hace un operario de producción, turnos y salario →</a></p>
     <p class="cobertura"><strong>Cobertura:</strong> también en municipios cercanos — sabana de Bogotá, área de Cali, Valle de Aburrá en Medellín, área de Bucaramanga y área de Barranquilla (ver detalle en la sección de Aseo).</p>
     <table class="cargos">
       <thead><tr><th>Cargo</th><th>Descripción</th><th>Ciudades</th><th></th></tr></thead>
@@ -515,6 +311,7 @@
     <h2><span class="num">06</span> Trabajo en el área de la salud</h2>
     <p class="intro">Una de las vacantes más buscadas en el país: trabajo de auxiliar de enfermería para técnicos y tecnólogos que quieren trabajar en clínicas, hospitales o atención domiciliaria, con o sin experiencia.</p>
     <p class="cobertura"><strong>Cobertura:</strong> también en municipios cercanos — sabana de Bogotá (Soacha, Chía, Cota, Zipaquirá), área de Cali (Yumbo, Jamundí, Palmira) y Valle de Aburrá en Medellín (Bello, Itagüí, Envigado).</p>
+    <p class="ver-guia"><a href="enfermeria-bogota-cali-medellin.html">Ver guía completa de auxiliar de enfermería en Bogotá, Cali y Medellín →</a> · <a href="cuanto-gana-auxiliar-enfermeria.html">¿Cuánto gana un auxiliar de enfermería? →</a></p>
     <table class="cargos">
       <thead><tr><th>Cargo</th><th>Descripción</th><th>Ciudades</th><th></th></tr></thead>
       <tbody>
@@ -588,6 +385,65 @@
       <li><dl><dt>¿Cómo saber si una oferta de trabajo es falsa?</dt><dd>Desconfía si te piden pagar por exámenes médicos, cursos, kits de dotación o "asegurar el cupo", si el salario está muy por encima del promedio, o si piden tu clave o un código por WhatsApp.</dd></dl></li>
       <li><dl><dt>¿Hay vacantes en Soacha, Bello, Itagüí u otros municipios cercanos?</dt><dd>Sí. Además de las 5 ciudades principales, hay vacantes activas en municipios como Soacha, Chía, Cota, Yumbo, Jamundí, Palmira, Bello, Itagüí, Envigado, Floridablanca, Girón, Soledad y Malambo.</dd></dl></li>
     </ol>
+  </section>
+
+  <section class="guias" id="ciudades">
+    <h2>Vacantes de empleo por ciudad</h2>
+    <p class="intro">Guía completa de oportunidades, requisitos y vacantes frecuentes en cada ciudad.</p>
+    <ul class="guia-list">
+      <li>
+        <h3>Barranquilla y la Costa</h3>
+        <p>Vacantes de aseo, logística, ventas y conductores en Barranquilla, Soledad, Malambo y la región Caribe.</p>
+        <a href="vacantes-barranquilla.html">Ver vacantes en Barranquilla →</a>
+      </li>
+      <li>
+        <h3>Medellín y el Valle de Aburrá</h3>
+        <p>Trabajo sin experiencia y medio tiempo en Medellín, Bello, Itagüí y Envigado.</p>
+        <a href="vacantes-medellin.html">Ver vacantes en Medellín →</a>
+      </li>
+      <li>
+        <h3>Cali y alrededores</h3>
+        <p>Vacantes sin experiencia en Cali, Yumbo, Jamundí y Palmira, incluida auxiliar de enfermería.</p>
+        <a href="vacantes-cali.html">Ver vacantes en Cali →</a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="guias" id="guias">
+    <h2>Guías para tu primer empleo</h2>
+    <p class="intro">Antes de aplicar, resuelve las dudas más comunes de quienes buscan su primer trabajo formal.</p>
+    <ul class="guia-list">
+      <li>
+        <h3>Hoja de vida sin experiencia</h3>
+        <p>Cómo armarla paso a paso, con ejemplo.</p>
+        <a href="hoja-de-vida-sin-experiencia.html">Ver guía →</a>
+      </li>
+      <li>
+        <h3>Entrevista de trabajo</h3>
+        <p>Preguntas frecuentes y cómo vestirte.</p>
+        <a href="entrevista-de-trabajo-guia.html">Ver guía →</a>
+      </li>
+      <li>
+        <h3>Funciones de un auxiliar de bodega</h3>
+        <p>Qué hace, requisitos y cuánto se gana.</p>
+        <a href="funciones-auxiliar-bodega.html">Ver guía →</a>
+      </li>
+      <li>
+        <h3>Qué hace un operario de producción</h3>
+        <p>Funciones, turnos y salario.</p>
+        <a href="funciones-operario-produccion.html">Ver guía →</a>
+      </li>
+      <li>
+        <h3>Qué es un supernumerario</h3>
+        <p>En qué consiste y cómo conseguir ese trabajo.</p>
+        <a href="que-es-supernumerario.html">Ver guía →</a>
+      </li>
+      <li>
+        <h3>Cuánto ganan los oficios operativos</h3>
+        <p>Bodega, producción, ventas, conductor y mantenimiento.</p>
+        <a href="cuanto-ganan-oficios-operativos.html">Ver guía →</a>
+      </li>
+    </ul>
   </section>
 
   <section class="canales" id="canales">
