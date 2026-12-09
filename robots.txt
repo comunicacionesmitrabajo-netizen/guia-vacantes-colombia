@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://comunicacionesmitrabajo-netizen.github.io/guia-vacantes-colombia/sitemap.xml
